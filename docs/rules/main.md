@@ -35,4 +35,4 @@
 1. Wir behalten uns vor, jederzeit und ohne Vorankündigung Änderungen an diesen Regeln vorzunehmen.
 2. Über Regeländerungen wird im Discord-Server in einer der Neuigkeits-Kanäle informiert.
 
-_Zuletzt inhaltlich geändert am: 28.11.2025_
+_Zuletzt inhaltlich geändert am: 28.11.2026_
